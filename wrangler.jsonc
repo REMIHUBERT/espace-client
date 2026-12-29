@@ -1,0 +1,9 @@
+{
+  // Le nom doit être identique à celui de l'application dans Cloudflare
+  "name": "espace-client",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "build": { "command": "node assembler.mjs" },
+  // Sans identifiant : Cloudflare crée la base au premier déploiement, puis la garde
+  "d1_databases": [{ "binding": "DB", "database_name": "espace-client","database_id": "5577a191-e42c-4254-963c-3055714689da" }]
+}

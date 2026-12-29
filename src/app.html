@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Espace client industriel</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div id="hors" role="status" hidden>Connexion perdue. Nouvel essai en cours.</div>
+<div class="app" id="app">
+<div>
+<header><div class="brand" id="brand">Atelier Corvenne</div><span class="who" id="who"></span><button id="toggle" hidden aria-expanded="false" aria-controls="panel">Voir l’ERP</button><a class="lien" href="/sortie">Quitter</a>
+<nav aria-label="Espace client"><a href="#commandes">Commandes</a><a href="#factures">Factures</a><a href="#chiffrages">Chiffrages</a><a href="#nouvelle-commande">Commander</a></nav></header>
+<main id="main"><p>Chargement…</p></main>
+</div>
+<aside id="panel" aria-label="Côté ERP"><div class="ph"><div><h2 id="erpname">Côté ERP</h2><button class="x" id="close">Masquer</button></div><p class="sim">ERP simulé : aucun vrai ERP n’est encore branché. Version {{VERSION}}.</p>
+<div class="tabs"><button data-tab="log">Échanges</button><button data-tab="act">Agir</button><button data-tab="sc">Scénario</button></div></div><div class="pb" id="pb"></div></aside>
+</div>
+<div id="toast" role="status"></div>
+<dialog id="dlg" aria-label="Facture"></dialog>
+<script src="/app.js"></script>
+</body>
+</html>

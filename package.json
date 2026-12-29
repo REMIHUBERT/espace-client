@@ -1,0 +1,12 @@
+{
+  "name": "espace-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assembler": "node assembler.mjs",
+    "dev": "wrangler dev",
+    "test": "node assembler.mjs && node --test"
+  },
+  "devDependencies": { "wrangler": "4.177.0" }
+}
